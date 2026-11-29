@@ -1,11 +1,11 @@
 {
  "latest": {
-  "updatedAt": "2026-11-28T08:52:00Z",
+  "updatedAt": "2026-11-29T08:52:00Z",
   "summary": {
-   "views": 40885,
-   "likes": 341,
+   "views": 43253,
+   "likes": 392,
    "comments": 6,
-   "engagementRate": 0.85,
+   "engagementRate": 0.92,
    "posts": 34,
    "scheduled": 0
   },
@@ -14,24 +14,24 @@
     "service": "instagram",
     "handle": "playstave",
     "posts": 14,
-    "views": 9616,
-    "likes": 155,
+    "views": 9631,
+    "likes": 157,
     "comments": 4
    },
    {
     "service": "tiktok",
     "handle": "stave9246",
     "posts": 12,
-    "views": 27203,
-    "likes": 147,
+    "views": 28941,
+    "likes": 193,
     "comments": 0
    },
    {
     "service": "youtube",
     "handle": "Stave",
     "posts": 11,
-    "views": 6741,
-    "likes": 70,
+    "views": 7356,
+    "likes": 73,
     "comments": 2
    }
   ],
@@ -39,20 +39,24 @@
    {
     "service": "tiktok",
     "caption": "Ever been stuck working out a riff?",
-    "pending": true,
+    "views": 1729,
+    "likes": 46,
+    "comments": 0,
     "sentAt": "2026-11-28T08:03:30Z"
    },
    {
     "service": "youtube",
     "caption": "Stuck working out the notes to a riff?",
-    "pending": true,
+    "views": 1139,
+    "likes": 7,
+    "comments": 0,
     "sentAt": "2026-11-27T18:39:12Z"
    },
    {
     "service": "instagram",
     "caption": "How do you play this?",
-    "views": 1289,
-    "likes": 16,
+    "views": 1302,
+    "likes": 18,
     "comments": 0,
     "sentAt": "2026-11-26T18:32:59Z"
    },
@@ -67,7 +71,7 @@
    {
     "service": "tiktok",
     "caption": "Too fast to follow?",
-    "views": 729,
+    "views": 731,
     "likes": 11,
     "comments": 0,
     "sentAt": "2026-11-13T18:32:58Z"
@@ -83,7 +87,7 @@
    {
     "service": "youtube",
     "caption": "Too fast to follow?",
-    "views": 255,
+    "views": 256,
     "likes": 2,
     "comments": 0,
     "sentAt": "2026-11-13T18:31:17Z"
@@ -91,7 +95,7 @@
    {
     "service": "tiktok",
     "caption": "The opening of Clair de Lune at half speed in Stave.",
-    "views": 775,
+    "views": 776,
     "likes": 6,
     "comments": 0,
     "sentAt": "2026-11-12T18:33:40Z"
@@ -131,7 +135,7 @@
    {
     "service": "youtube",
     "caption": "Played once.",
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "sentAt": "2026-11-11T18:32:16Z"
@@ -171,7 +175,7 @@
    {
     "service": "tiktok",
     "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
-    "views": 786,
+    "views": 788,
     "likes": 34,
     "comments": 0,
     "sentAt": "2026-11-07T18:31:20Z"
@@ -235,7 +239,7 @@
    {
     "service": "tiktok",
     "caption": "No tab for it anywhere?",
-    "views": 776,
+    "views": 778,
     "likes": 10,
     "comments": 0,
     "sentAt": "2026-11-04T18:34:04Z"
@@ -259,7 +263,7 @@
    {
     "service": "instagram",
     "caption": "Stave is out now on the App Store.",
-    "views": 411,
+    "views": 413,
     "likes": 8,
     "comments": 0,
     "sentAt": "2026-11-03T18:33:21Z"
@@ -267,7 +271,7 @@
    {
     "service": "tiktok",
     "caption": "Stave is out now on the App Store.",
-    "views": 20328,
+    "views": 20330,
     "likes": 25,
     "comments": 0,
     "sentAt": "2026-11-03T18:33:09Z"
@@ -518,6 +522,13 @@
    "date": "2026-11-28",
    "totalViews": 43560,
    "totalLikes": 372,
+   "totalComments": 6,
+   "postsSent": 37
+  },
+  {
+   "date": "2026-11-29",
+   "totalViews": 45928,
+   "totalLikes": 423,
    "totalComments": 6,
    "postsSent": 37
   }
