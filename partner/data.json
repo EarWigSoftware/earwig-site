@@ -1,45 +1,57 @@
 {
   "latest": {
-    "updatedAt": "2026-12-02T08:55:00Z",
+    "updatedAt": "2026-12-03T08:52:00Z",
     "summary": {
-      "views": 44362,
-      "likes": 405,
-      "comments": 6,
-      "engagementRate": 0.93,
-      "posts": 36,
-      "scheduled": 4
+      "views": 43601,
+      "likes": 382,
+      "comments": 2,
+      "engagementRate": 0.88,
+      "posts": 35,
+      "scheduled": 2
     },
     "channels": [
       {
         "service": "instagram",
         "handle": "playstave",
         "posts": 14,
-        "views": 9638,
+        "views": 9639,
         "likes": 157,
         "comments": 4
       },
       {
         "service": "tiktok",
         "handle": "stave9246",
-        "posts": 13,
-        "views": 29613,
+        "posts": 14,
+        "views": 29630,
         "likes": 205,
         "comments": 0
       },
       {
         "service": "youtube",
         "handle": "Stave",
-        "posts": 12,
-        "views": 7786,
-        "likes": 74,
+        "posts": 13,
+        "views": 8616,
+        "likes": 77,
         "comments": 2
       }
     ],
     "topPosts": [
       {
         "service": "tiktok",
+        "caption": "One take on acoustic guitar.",
+        "sentAt": "2026-12-02T18:33:46Z",
+        "pending": true
+      },
+      {
+        "service": "youtube",
+        "caption": "One take on acoustic guitar.",
+        "sentAt": "2026-12-02T18:31:27Z",
+        "pending": true
+      },
+      {
+        "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 638,
+        "views": 643,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -47,15 +59,15 @@
       {
         "service": "youtube",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 229,
-        "likes": 1,
+        "views": 933,
+        "likes": 3,
         "comments": 0,
         "sentAt": "2026-12-01T18:30:54Z"
       },
       {
         "service": "tiktok",
         "caption": "Ever been stuck working out a riff?",
-        "views": 1744,
+        "views": 1745,
         "likes": 47,
         "comments": 0,
         "sentAt": "2026-11-28T08:03:30Z"
@@ -63,7 +75,7 @@
       {
         "service": "youtube",
         "caption": "Stuck working out the notes to a riff?",
-        "views": 1336,
+        "views": 1337,
         "likes": 7,
         "comments": 0,
         "sentAt": "2026-11-27T18:39:12Z"
@@ -71,7 +83,7 @@
       {
         "service": "instagram",
         "caption": "How do you play this?",
-        "views": 1309,
+        "views": 1310,
         "likes": 18,
         "comments": 0,
         "sentAt": "2026-11-26T18:32:59Z"
@@ -87,7 +99,7 @@
       {
         "service": "tiktok",
         "caption": "Too fast to follow?",
-        "views": 734,
+        "views": 735,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-11-13T18:32:58Z"
@@ -103,7 +115,7 @@
       {
         "service": "youtube",
         "caption": "Too fast to follow?",
-        "views": 256,
+        "views": 257,
         "likes": 2,
         "comments": 0,
         "sentAt": "2026-11-13T18:31:17Z"
@@ -111,7 +123,7 @@
       {
         "service": "tiktok",
         "caption": "The opening of Clair de Lune at half speed in Stave.",
-        "views": 778,
+        "views": 779,
         "likes": 6,
         "comments": 0,
         "sentAt": "2026-11-12T18:33:40Z"
@@ -143,7 +155,7 @@
       {
         "service": "tiktok",
         "caption": "Played once.",
-        "views": 710,
+        "views": 711,
         "likes": 6,
         "comments": 0,
         "sentAt": "2026-11-11T18:34:02Z"
@@ -159,7 +171,7 @@
       {
         "service": "tiktok",
         "caption": "Played it once.",
-        "views": 780,
+        "views": 783,
         "likes": 14,
         "comments": 0,
         "sentAt": "2026-11-10T18:33:03Z"
@@ -175,7 +187,7 @@
       {
         "service": "youtube",
         "caption": "Played it once.",
-        "views": 471,
+        "views": 470,
         "likes": 3,
         "comments": 0,
         "sentAt": "2026-11-10T18:31:09Z"
@@ -191,7 +203,7 @@
       {
         "service": "tiktok",
         "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
-        "views": 789,
+        "views": 791,
         "likes": 34,
         "comments": 0,
         "sentAt": "2026-11-07T18:31:20Z"
@@ -207,7 +219,7 @@
       {
         "service": "tiktok",
         "caption": "How do you play this?",
-        "views": 751,
+        "views": 752,
         "likes": 10,
         "comments": 0,
         "sentAt": "2026-11-06T18:32:24Z"
@@ -231,7 +243,7 @@
       {
         "service": "tiktok",
         "caption": "Clair de Lune on my upright, recorded on my phone.",
-        "views": 758,
+        "views": 759,
         "likes": 16,
         "comments": 0,
         "sentAt": "2026-11-05T18:33:01Z"
@@ -271,7 +283,7 @@
       {
         "service": "youtube",
         "caption": "No tab for it anywhere?",
-        "views": 1293,
+        "views": 1294,
         "likes": 14,
         "comments": 0,
         "sentAt": "2026-11-04T18:31:50Z"
@@ -287,7 +299,7 @@
       {
         "service": "tiktok",
         "caption": "Stave is out now on the App Store.",
-        "views": 20336,
+        "views": 20337,
         "likes": 25,
         "comments": 0,
         "sentAt": "2026-11-03T18:33:09Z"
@@ -299,43 +311,9 @@
         "likes": 1,
         "comments": 0,
         "sentAt": "2026-11-03T18:32:04Z"
-      },
-      {
-        "service": "tiktok",
-        "caption": "Welcome to Stave.",
-        "views": 16,
-        "likes": 2,
-        "comments": 0,
-        "sentAt": "2026-11-02T19:06:59Z"
-      },
-      {
-        "service": "instagram",
-        "caption": "Welcome to Stave.",
-        "views": 786,
-        "likes": 14,
-        "comments": 4,
-        "sentAt": "2026-11-02T19:06:57Z"
-      },
-      {
-        "service": "youtube",
-        "caption": "Welcome to Stave.",
-        "views": 807,
-        "likes": 10,
-        "comments": 0,
-        "sentAt": "2026-11-02T19:05:21Z"
       }
     ],
     "upcoming": [
-      {
-        "service": "youtube",
-        "caption": "One take on acoustic guitar.",
-        "dueAt": "2026-12-02T18:30:00Z"
-      },
-      {
-        "service": "tiktok",
-        "caption": "One take on acoustic guitar.",
-        "dueAt": "2026-12-02T18:30:00Z"
-      },
       {
         "service": "youtube",
         "caption": "Played a reel on the acoustic, strummed backing.",
@@ -565,6 +543,13 @@
       "totalLikes": 436,
       "totalComments": 6,
       "postsSent": 39
+    },
+    {
+      "date": "2026-12-03",
+      "totalViews": 47885,
+      "totalLikes": 439,
+      "totalComments": 6,
+      "postsSent": 41
     }
   ]
 }
