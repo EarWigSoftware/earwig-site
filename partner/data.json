@@ -1,57 +1,73 @@
 {
   "latest": {
-    "updatedAt": "2026-12-03T08:52:00Z",
+    "updatedAt": "2026-12-04T08:52:00Z",
     "summary": {
-      "views": 43601,
-      "likes": 382,
+      "views": 23951,
+      "likes": 354,
       "comments": 2,
-      "engagementRate": 0.88,
-      "posts": 35,
-      "scheduled": 2
+      "engagementRate": 1.49,
+      "posts": 34,
+      "scheduled": 0
     },
     "channels": [
       {
         "service": "instagram",
         "handle": "playstave",
         "posts": 14,
-        "views": 9639,
+        "views": 9640,
         "likes": 157,
         "comments": 4
       },
       {
         "service": "tiktok",
         "handle": "stave9246",
-        "posts": 14,
-        "views": 29630,
-        "likes": 205,
+        "posts": 15,
+        "views": 30314,
+        "likes": 209,
         "comments": 0
       },
       {
         "service": "youtube",
         "handle": "Stave",
-        "posts": 13,
-        "views": 8616,
-        "likes": 77,
+        "posts": 14,
+        "views": 9316,
+        "likes": 79,
         "comments": 2
       }
     ],
     "topPosts": [
       {
         "service": "tiktok",
-        "caption": "One take on acoustic guitar.",
-        "sentAt": "2026-12-02T18:33:46Z",
+        "caption": "Strummed backing for a reel in E major on the acoustic.",
+        "sentAt": "2026-12-03T18:32:08Z",
         "pending": true
       },
       {
         "service": "youtube",
-        "caption": "One take on acoustic guitar.",
-        "sentAt": "2026-12-02T18:31:27Z",
+        "caption": "Strummed backing for a reel in E major on the acoustic.",
+        "sentAt": "2026-12-03T18:31:22Z",
         "pending": true
       },
       {
         "service": "tiktok",
+        "caption": "One take on acoustic guitar.",
+        "views": 662,
+        "likes": 4,
+        "comments": 0,
+        "sentAt": "2026-12-02T18:33:46Z"
+      },
+      {
+        "service": "youtube",
+        "caption": "One take on acoustic guitar.",
+        "views": 471,
+        "likes": 2,
+        "comments": 0,
+        "sentAt": "2026-12-02T18:31:27Z"
+      },
+      {
+        "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 643,
+        "views": 650,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -59,7 +75,7 @@
       {
         "service": "youtube",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 933,
+        "views": 1174,
         "likes": 3,
         "comments": 0,
         "sentAt": "2026-12-01T18:30:54Z"
@@ -67,7 +83,7 @@
       {
         "service": "tiktok",
         "caption": "Ever been stuck working out a riff?",
-        "views": 1745,
+        "views": 1750,
         "likes": 47,
         "comments": 0,
         "sentAt": "2026-11-28T08:03:30Z"
@@ -99,7 +115,7 @@
       {
         "service": "tiktok",
         "caption": "Too fast to follow?",
-        "views": 735,
+        "views": 736,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-11-13T18:32:58Z"
@@ -171,7 +187,7 @@
       {
         "service": "tiktok",
         "caption": "Played it once.",
-        "views": 783,
+        "views": 784,
         "likes": 14,
         "comments": 0,
         "sentAt": "2026-11-10T18:33:03Z"
@@ -195,7 +211,7 @@
       {
         "service": "instagram",
         "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
-        "views": 1134,
+        "views": 1135,
         "likes": 18,
         "comments": 0,
         "sentAt": "2026-11-07T18:31:29Z"
@@ -203,7 +219,7 @@
       {
         "service": "tiktok",
         "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
-        "views": 791,
+        "views": 793,
         "likes": 34,
         "comments": 0,
         "sentAt": "2026-11-07T18:31:20Z"
@@ -267,7 +283,7 @@
       {
         "service": "tiktok",
         "caption": "No tab for it anywhere?",
-        "views": 781,
+        "views": 784,
         "likes": 10,
         "comments": 0,
         "sentAt": "2026-11-04T18:34:04Z"
@@ -287,44 +303,9 @@
         "likes": 14,
         "comments": 0,
         "sentAt": "2026-11-04T18:31:50Z"
-      },
-      {
-        "service": "instagram",
-        "caption": "Stave is out now on the App Store.",
-        "views": 413,
-        "likes": 8,
-        "comments": 0,
-        "sentAt": "2026-11-03T18:33:21Z"
-      },
-      {
-        "service": "tiktok",
-        "caption": "Stave is out now on the App Store.",
-        "views": 20337,
-        "likes": 25,
-        "comments": 0,
-        "sentAt": "2026-11-03T18:33:09Z"
-      },
-      {
-        "service": "youtube",
-        "caption": "Stave is out now on the App Store.",
-        "views": 282,
-        "likes": 1,
-        "comments": 0,
-        "sentAt": "2026-11-03T18:32:04Z"
       }
     ],
-    "upcoming": [
-      {
-        "service": "youtube",
-        "caption": "Played a reel on the acoustic, strummed backing.",
-        "dueAt": "2026-12-03T18:30:00Z"
-      },
-      {
-        "service": "tiktok",
-        "caption": "Played a reel on the acoustic, strummed backing.",
-        "dueAt": "2026-12-03T18:30:00Z"
-      }
-    ]
+    "upcoming": []
   },
   "history": [
     {
@@ -550,6 +531,13 @@
       "totalLikes": 439,
       "totalComments": 6,
       "postsSent": 41
+    },
+    {
+      "date": "2026-12-04",
+      "totalViews": 49270,
+      "totalLikes": 445,
+      "totalComments": 6,
+      "postsSent": 43
     }
   ]
 }
