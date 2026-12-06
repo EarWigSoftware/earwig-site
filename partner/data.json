@@ -1,61 +1,79 @@
 {
   "latest": {
-    "updatedAt": "2026-12-05T08:52:00Z",
+    "updatedAt": "2026-12-06T08:52:00Z",
     "summary": {
-      "views": 23409,
-      "likes": 337,
+      "views": 23188,
+      "likes": 331,
       "comments": 2,
-      "engagementRate": 1.45,
+      "engagementRate": 1.44,
       "posts": 31,
-      "scheduled": 5
+      "scheduled": 2
     },
     "channels": [
       {
         "service": "instagram",
         "handle": "playstave",
-        "posts": 14,
-        "views": 9644,
-        "likes": 157,
+        "posts": 15,
+        "views": 9838,
+        "likes": 168,
         "comments": 4
       },
       {
         "service": "tiktok",
         "handle": "stave9246",
-        "posts": 15,
-        "views": 31700,
-        "likes": 227,
+        "posts": 16,
+        "views": 32803,
+        "likes": 244,
         "comments": 0
       },
       {
         "service": "youtube",
         "handle": "Stave",
-        "posts": 14,
-        "views": 9740,
-        "likes": 81,
+        "posts": 15,
+        "views": 10136,
+        "likes": 84,
         "comments": 2
       }
     ],
     "topPosts": [
       {
         "service": "tiktok",
+        "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
+        "sentAt": "2026-12-05T10:02:47Z",
+        "pending": true
+      },
+      {
+        "service": "instagram",
+        "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
+        "sentAt": "2026-12-05T10:01:50Z",
+        "pending": true
+      },
+      {
+        "service": "youtube",
+        "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
+        "sentAt": "2026-12-05T10:00:36Z",
+        "pending": true
+      },
+      {
+        "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1368,
-        "likes": 17,
+        "views": 1736,
+        "likes": 20,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
       },
       {
         "service": "youtube",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 288,
-        "likes": 2,
+        "views": 369,
+        "likes": 4,
         "comments": 0,
         "sentAt": "2026-12-03T18:31:22Z"
       },
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 667,
+        "views": 676,
         "likes": 5,
         "comments": 0,
         "sentAt": "2026-12-02T18:33:46Z"
@@ -63,7 +81,7 @@
       {
         "service": "youtube",
         "caption": "One take on acoustic guitar.",
-        "views": 728,
+        "views": 731,
         "likes": 3,
         "comments": 0,
         "sentAt": "2026-12-02T18:31:27Z"
@@ -71,7 +89,7 @@
       {
         "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 657,
+        "views": 664,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -79,7 +97,7 @@
       {
         "service": "youtube",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 1164,
+        "views": 1165,
         "likes": 3,
         "comments": 0,
         "sentAt": "2026-12-01T18:30:54Z"
@@ -87,7 +105,7 @@
       {
         "service": "tiktok",
         "caption": "Ever been stuck working out a riff?",
-        "views": 1751,
+        "views": 1756,
         "likes": 47,
         "comments": 0,
         "sentAt": "2026-11-28T08:03:30Z"
@@ -95,7 +113,7 @@
       {
         "service": "youtube",
         "caption": "Stuck working out the notes to a riff?",
-        "views": 1337,
+        "views": 1341,
         "likes": 7,
         "comments": 0,
         "sentAt": "2026-11-27T18:39:12Z"
@@ -103,7 +121,7 @@
       {
         "service": "instagram",
         "caption": "How do you play this?",
-        "views": 1310,
+        "views": 1311,
         "likes": 18,
         "comments": 0,
         "sentAt": "2026-11-26T18:32:59Z"
@@ -119,7 +137,7 @@
       {
         "service": "tiktok",
         "caption": "Too fast to follow?",
-        "views": 736,
+        "views": 737,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-11-13T18:32:58Z"
@@ -143,7 +161,7 @@
       {
         "service": "tiktok",
         "caption": "The opening of Clair de Lune at half speed in Stave.",
-        "views": 780,
+        "views": 782,
         "likes": 6,
         "comments": 0,
         "sentAt": "2026-11-12T18:33:40Z"
@@ -175,7 +193,7 @@
       {
         "service": "tiktok",
         "caption": "Played once.",
-        "views": 711,
+        "views": 712,
         "likes": 6,
         "comments": 0,
         "sentAt": "2026-11-11T18:34:02Z"
@@ -191,7 +209,7 @@
       {
         "service": "tiktok",
         "caption": "Played it once.",
-        "views": 785,
+        "views": 788,
         "likes": 14,
         "comments": 0,
         "sentAt": "2026-11-10T18:33:03Z"
@@ -215,7 +233,7 @@
       {
         "service": "instagram",
         "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
-        "views": 1136,
+        "views": 1137,
         "likes": 18,
         "comments": 0,
         "sentAt": "2026-11-07T18:31:29Z"
@@ -223,7 +241,7 @@
       {
         "service": "tiktok",
         "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
-        "views": 794,
+        "views": 795,
         "likes": 34,
         "comments": 0,
         "sentAt": "2026-11-07T18:31:20Z"
@@ -231,7 +249,7 @@
       {
         "service": "youtube",
         "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
-        "views": 1163,
+        "views": 1166,
         "likes": 16,
         "comments": 2,
         "sentAt": "2026-11-07T18:30:20Z"
@@ -239,7 +257,7 @@
       {
         "service": "tiktok",
         "caption": "How do you play this?",
-        "views": 752,
+        "views": 753,
         "likes": 10,
         "comments": 0,
         "sentAt": "2026-11-06T18:32:24Z"
@@ -259,48 +277,9 @@
         "likes": 10,
         "comments": 0,
         "sentAt": "2026-11-06T18:30:53Z"
-      },
-      {
-        "service": "tiktok",
-        "caption": "Clair de Lune on my upright, recorded on my phone.",
-        "views": 760,
-        "likes": 16,
-        "comments": 0,
-        "sentAt": "2026-11-05T18:33:01Z"
-      },
-      {
-        "service": "instagram",
-        "caption": "Clair de Lune on my upright, recorded on my phone.",
-        "views": 483,
-        "likes": 12,
-        "comments": 0,
-        "sentAt": "2026-11-05T18:31:51Z"
-      },
-      {
-        "service": "youtube",
-        "caption": "Clair de Lune on my upright, recorded on my phone and run through Stave.",
-        "views": 663,
-        "likes": 9,
-        "comments": 0,
-        "sentAt": "2026-11-05T18:31:18Z"
       }
     ],
     "upcoming": [
-      {
-        "service": "instagram",
-        "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "dueAt": "2026-12-05T10:00:00Z"
-      },
-      {
-        "service": "youtube",
-        "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "dueAt": "2026-12-05T10:00:00Z"
-      },
-      {
-        "service": "tiktok",
-        "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "dueAt": "2026-12-05T10:00:00Z"
-      },
       {
         "service": "youtube",
         "caption": "One take on the piano.",
@@ -551,6 +530,13 @@
       "totalLikes": 465,
       "totalComments": 6,
       "postsSent": 43
+    },
+    {
+      "date": "2026-12-06",
+      "totalViews": 52777,
+      "totalLikes": 496,
+      "totalComments": 6,
+      "postsSent": 46
     }
   ]
 }
