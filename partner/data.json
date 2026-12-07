@@ -1,12 +1,12 @@
 {
   "latest": {
-    "updatedAt": "2026-12-06T08:52:00Z",
+    "updatedAt": "2026-12-07T08:52:00Z",
     "summary": {
-      "views": 23188,
-      "likes": 331,
+      "views": 19958,
+      "likes": 313,
       "comments": 2,
-      "engagementRate": 1.44,
-      "posts": 31,
+      "engagementRate": 1.58,
+      "posts": 28,
       "scheduled": 2
     },
     "channels": [
@@ -14,23 +14,23 @@
         "service": "instagram",
         "handle": "playstave",
         "posts": 15,
-        "views": 9838,
-        "likes": 168,
+        "views": 9911,
+        "likes": 175,
         "comments": 4
       },
       {
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 16,
-        "views": 32803,
-        "likes": 244,
+        "views": 33126,
+        "likes": 258,
         "comments": 0
       },
       {
         "service": "youtube",
         "handle": "Stave",
         "posts": 15,
-        "views": 10136,
+        "views": 10199,
         "likes": 84,
         "comments": 2
       }
@@ -39,25 +39,31 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "sentAt": "2026-12-05T10:02:47Z",
-        "pending": true
+        "views": 920,
+        "likes": 26,
+        "comments": 0,
+        "sentAt": "2026-12-05T10:02:47Z"
       },
       {
         "service": "instagram",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "sentAt": "2026-12-05T10:01:50Z",
-        "pending": true
+        "views": 260,
+        "likes": 17,
+        "comments": 0,
+        "sentAt": "2026-12-05T10:01:50Z"
       },
       {
         "service": "youtube",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "sentAt": "2026-12-05T10:00:36Z",
-        "pending": true
+        "views": 373,
+        "likes": 1,
+        "comments": 0,
+        "sentAt": "2026-12-05T10:00:36Z"
       },
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1736,
+        "views": 1765,
         "likes": 20,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -65,7 +71,7 @@
       {
         "service": "youtube",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 369,
+        "views": 367,
         "likes": 4,
         "comments": 0,
         "sentAt": "2026-12-03T18:31:22Z"
@@ -73,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 676,
+        "views": 686,
         "likes": 5,
         "comments": 0,
         "sentAt": "2026-12-02T18:33:46Z"
@@ -81,7 +87,7 @@
       {
         "service": "youtube",
         "caption": "One take on acoustic guitar.",
-        "views": 731,
+        "views": 726,
         "likes": 3,
         "comments": 0,
         "sentAt": "2026-12-02T18:31:27Z"
@@ -89,7 +95,7 @@
       {
         "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 664,
+        "views": 676,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -105,7 +111,7 @@
       {
         "service": "tiktok",
         "caption": "Ever been stuck working out a riff?",
-        "views": 1756,
+        "views": 1768,
         "likes": 47,
         "comments": 0,
         "sentAt": "2026-11-28T08:03:30Z"
@@ -121,7 +127,7 @@
       {
         "service": "instagram",
         "caption": "How do you play this?",
-        "views": 1311,
+        "views": 1312,
         "likes": 18,
         "comments": 0,
         "sentAt": "2026-11-26T18:32:59Z"
@@ -137,7 +143,7 @@
       {
         "service": "tiktok",
         "caption": "Too fast to follow?",
-        "views": 737,
+        "views": 747,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-11-13T18:32:58Z"
@@ -161,7 +167,7 @@
       {
         "service": "tiktok",
         "caption": "The opening of Clair de Lune at half speed in Stave.",
-        "views": 782,
+        "views": 789,
         "likes": 6,
         "comments": 0,
         "sentAt": "2026-11-12T18:33:40Z"
@@ -193,7 +199,7 @@
       {
         "service": "tiktok",
         "caption": "Played once.",
-        "views": 712,
+        "views": 718,
         "likes": 6,
         "comments": 0,
         "sentAt": "2026-11-11T18:34:02Z"
@@ -209,7 +215,7 @@
       {
         "service": "tiktok",
         "caption": "Played it once.",
-        "views": 788,
+        "views": 790,
         "likes": 14,
         "comments": 0,
         "sentAt": "2026-11-10T18:33:03Z"
@@ -225,7 +231,7 @@
       {
         "service": "youtube",
         "caption": "Played it once.",
-        "views": 470,
+        "views": 471,
         "likes": 3,
         "comments": 0,
         "sentAt": "2026-11-10T18:31:09Z"
@@ -241,8 +247,8 @@
       {
         "service": "tiktok",
         "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
-        "views": 795,
-        "likes": 34,
+        "views": 803,
+        "likes": 36,
         "comments": 0,
         "sentAt": "2026-11-07T18:31:20Z"
       },
@@ -253,30 +259,6 @@
         "likes": 16,
         "comments": 2,
         "sentAt": "2026-11-07T18:30:20Z"
-      },
-      {
-        "service": "tiktok",
-        "caption": "How do you play this?",
-        "views": 753,
-        "likes": 10,
-        "comments": 0,
-        "sentAt": "2026-11-06T18:32:24Z"
-      },
-      {
-        "service": "instagram",
-        "caption": "How do you play this?",
-        "views": 1700,
-        "likes": 18,
-        "comments": 0,
-        "sentAt": "2026-11-06T18:31:45Z"
-      },
-      {
-        "service": "youtube",
-        "caption": "How do you play this?",
-        "views": 1228,
-        "likes": 10,
-        "comments": 0,
-        "sentAt": "2026-11-06T18:30:53Z"
       }
     ],
     "upcoming": [
@@ -535,6 +517,13 @@
       "date": "2026-12-06",
       "totalViews": 52777,
       "totalLikes": 496,
+      "totalComments": 6,
+      "postsSent": 46
+    },
+    {
+      "date": "2026-12-07",
+      "totalViews": 53236,
+      "totalLikes": 517,
       "totalComments": 6,
       "postsSent": 46
     }
