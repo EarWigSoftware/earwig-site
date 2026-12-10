@@ -1,11 +1,11 @@
 {
   "latest": {
-    "updatedAt": "2026-12-09T08:52:00Z",
+    "updatedAt": "2026-12-10T08:52:00Z",
     "summary": {
-      "views": 18024,
-      "likes": 258,
+      "views": 18100,
+      "likes": 260,
       "comments": 0,
-      "engagementRate": 1.43,
+      "engagementRate": 1.44,
       "posts": 27,
       "scheduled": 0
     },
@@ -14,7 +14,7 @@
         "service": "instagram",
         "handle": "playstave",
         "posts": 15,
-        "views": 10066,
+        "views": 10069,
         "likes": 177,
         "comments": 4
       },
@@ -22,8 +22,8 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 33926,
-        "likes": 268,
+        "views": 34045,
+        "likes": 270,
         "comments": 0
       },
       {
@@ -39,8 +39,8 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 649,
-        "likes": 8,
+        "views": 658,
+        "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
       },
@@ -55,15 +55,15 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1005,
-        "likes": 28,
+        "views": 1044,
+        "likes": 29,
         "comments": 0,
         "sentAt": "2026-12-05T10:02:47Z"
       },
       {
         "service": "instagram",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 402,
+        "views": 404,
         "likes": 19,
         "comments": 0,
         "sentAt": "2026-12-05T10:01:50Z"
@@ -79,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1799,
+        "views": 1819,
         "likes": 20,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -95,7 +95,7 @@
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 695,
+        "views": 697,
         "likes": 5,
         "comments": 0,
         "sentAt": "2026-12-02T18:33:46Z"
@@ -127,7 +127,7 @@
       {
         "service": "tiktok",
         "caption": "Ever been stuck working out a riff?",
-        "views": 1771,
+        "views": 1773,
         "likes": 47,
         "comments": 0,
         "sentAt": "2026-11-28T08:03:30Z"
@@ -207,7 +207,7 @@
       {
         "service": "instagram",
         "caption": "Played once.",
-        "views": 235,
+        "views": 236,
         "likes": 12,
         "comments": 0,
         "sentAt": "2026-11-11T18:34:14Z"
@@ -231,7 +231,7 @@
       {
         "service": "tiktok",
         "caption": "Played it once.",
-        "views": 794,
+        "views": 795,
         "likes": 14,
         "comments": 0,
         "sentAt": "2026-11-10T18:33:03Z"
@@ -519,6 +519,13 @@
       "date": "2026-12-09",
       "totalViews": 54421,
       "totalLikes": 532,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-10",
+      "totalViews": 54543,
+      "totalLikes": 534,
       "totalComments": 6,
       "postsSent": 48
     }
