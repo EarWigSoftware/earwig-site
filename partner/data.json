@@ -1,12 +1,12 @@
 {
   "latest": {
-    "updatedAt": "2026-12-12T08:52:00Z",
+    "updatedAt": "2026-12-13T08:52:00Z",
     "summary": {
-      "views": 15768,
-      "likes": 220,
+      "views": 14765,
+      "likes": 210,
       "comments": 0,
-      "engagementRate": 1.4,
-      "posts": 21,
+      "engagementRate": 1.42,
+      "posts": 18,
       "scheduled": 0
     },
     "channels": [
@@ -14,7 +14,7 @@
         "service": "instagram",
         "handle": "playstave",
         "posts": 15,
-        "views": 10084,
+        "views": 10085,
         "likes": 177,
         "comments": 4
       },
@@ -22,8 +22,8 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34139,
-        "likes": 272,
+        "views": 34204,
+        "likes": 273,
         "comments": 0
       },
       {
@@ -39,7 +39,7 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 672,
+        "views": 682,
         "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
@@ -55,8 +55,8 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1081,
-        "likes": 30,
+        "views": 1107,
+        "likes": 31,
         "comments": 0,
         "sentAt": "2026-12-05T10:02:47Z"
       },
@@ -79,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1842,
+        "views": 1847,
         "likes": 21,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -95,7 +95,7 @@
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 702,
+        "views": 703,
         "likes": 5,
         "comments": 0,
         "sentAt": "2026-12-02T18:33:46Z"
@@ -111,7 +111,7 @@
       {
         "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 684,
+        "views": 686,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -143,7 +143,7 @@
       {
         "service": "instagram",
         "caption": "How do you play this?",
-        "views": 1317,
+        "views": 1318,
         "likes": 18,
         "comments": 0,
         "sentAt": "2026-11-26T18:32:59Z"
@@ -179,30 +179,6 @@
         "likes": 2,
         "comments": 0,
         "sentAt": "2026-11-13T18:31:17Z"
-      },
-      {
-        "service": "tiktok",
-        "caption": "The opening of Clair de Lune at half speed in Stave.",
-        "views": 795,
-        "likes": 6,
-        "comments": 0,
-        "sentAt": "2026-11-12T18:33:40Z"
-      },
-      {
-        "service": "instagram",
-        "caption": "The opening of Clair de Lune at half speed in Stave.",
-        "views": 201,
-        "likes": 4,
-        "comments": 0,
-        "sentAt": "2026-11-12T18:33:25Z"
-      },
-      {
-        "service": "youtube",
-        "caption": "The opening of Clair de Lune at half speed in Stave.",
-        "views": 52,
-        "likes": 1,
-        "comments": 0,
-        "sentAt": "2026-11-12T18:31:51Z"
       }
     ],
     "upcoming": []
@@ -492,6 +468,13 @@
       "date": "2026-12-12",
       "totalViews": 54664,
       "totalLikes": 536,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-13",
+      "totalViews": 54730,
+      "totalLikes": 537,
       "totalComments": 6,
       "postsSent": 48
     }
