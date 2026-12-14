@@ -1,12 +1,12 @@
 {
   "latest": {
-    "updatedAt": "2026-12-13T08:52:00Z",
+    "updatedAt": "2026-12-14T08:52:00Z",
     "summary": {
-      "views": 14765,
-      "likes": 210,
+      "views": 12258,
+      "likes": 196,
       "comments": 0,
-      "engagementRate": 1.42,
-      "posts": 18,
+      "engagementRate": 1.6,
+      "posts": 15,
       "scheduled": 0
     },
     "channels": [
@@ -14,7 +14,7 @@
         "service": "instagram",
         "handle": "playstave",
         "posts": 15,
-        "views": 10085,
+        "views": 8771,
         "likes": 177,
         "comments": 4
       },
@@ -22,8 +22,8 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34204,
-        "likes": 273,
+        "views": 34238,
+        "likes": 274,
         "comments": 0
       },
       {
@@ -39,7 +39,7 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 682,
+        "views": 692,
         "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
@@ -55,8 +55,8 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1107,
-        "likes": 31,
+        "views": 1121,
+        "likes": 32,
         "comments": 0,
         "sentAt": "2026-12-05T10:02:47Z"
       },
@@ -79,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1847,
+        "views": 1853,
         "likes": 21,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -111,7 +111,7 @@
       {
         "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 686,
+        "views": 688,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -127,7 +127,7 @@
       {
         "service": "tiktok",
         "caption": "Ever been stuck working out a riff?",
-        "views": 1777,
+        "views": 1779,
         "likes": 47,
         "comments": 0,
         "sentAt": "2026-11-28T08:03:30Z"
@@ -143,7 +143,7 @@
       {
         "service": "instagram",
         "caption": "How do you play this?",
-        "views": 1318,
+        "views": 0,
         "likes": 18,
         "comments": 0,
         "sentAt": "2026-11-26T18:32:59Z"
@@ -155,30 +155,6 @@
         "likes": 13,
         "comments": 0,
         "sentAt": "2026-11-14T18:33:15Z"
-      },
-      {
-        "service": "tiktok",
-        "caption": "Too fast to follow?",
-        "views": 752,
-        "likes": 11,
-        "comments": 0,
-        "sentAt": "2026-11-13T18:32:58Z"
-      },
-      {
-        "service": "instagram",
-        "caption": "Too fast to follow?",
-        "views": 214,
-        "likes": 2,
-        "comments": 0,
-        "sentAt": "2026-11-13T18:32:57Z"
-      },
-      {
-        "service": "youtube",
-        "caption": "Too fast to follow?",
-        "views": 257,
-        "likes": 2,
-        "comments": 0,
-        "sentAt": "2026-11-13T18:31:17Z"
       }
     ],
     "upcoming": []
@@ -475,6 +451,13 @@
       "date": "2026-12-13",
       "totalViews": 54730,
       "totalLikes": 537,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-14",
+      "totalViews": 53450,
+      "totalLikes": 538,
       "totalComments": 6,
       "postsSent": 48
     }
