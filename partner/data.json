@@ -1,11 +1,11 @@
 {
   "latest": {
-    "updatedAt": "2026-12-15T08:52:00Z",
+    "updatedAt": "2026-12-16T08:52:00Z",
     "summary": {
-      "views": 12815,
-      "likes": 184,
+      "views": 12840,
+      "likes": 187,
       "comments": 0,
-      "engagementRate": 1.44,
+      "engagementRate": 1.46,
       "posts": 14,
       "scheduled": 0
     },
@@ -14,16 +14,16 @@
         "service": "instagram",
         "handle": "playstave",
         "posts": 15,
-        "views": 10089,
-        "likes": 177,
+        "views": 10091,
+        "likes": 178,
         "comments": 4
       },
       {
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34271,
-        "likes": 275,
+        "views": 34296,
+        "likes": 278,
         "comments": 0
       },
       {
@@ -39,7 +39,7 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 696,
+        "views": 697,
         "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
@@ -55,8 +55,8 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1136,
-        "likes": 33,
+        "views": 1151,
+        "likes": 35,
         "comments": 0,
         "sentAt": "2026-12-05T10:02:47Z"
       },
@@ -79,8 +79,8 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1860,
-        "likes": 21,
+        "views": 1866,
+        "likes": 22,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
       },
@@ -95,7 +95,7 @@
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 705,
+        "views": 707,
         "likes": 5,
         "comments": 0,
         "sentAt": "2026-12-02T18:33:46Z"
@@ -127,7 +127,7 @@
       {
         "service": "tiktok",
         "caption": "Ever been stuck working out a riff?",
-        "views": 1782,
+        "views": 1783,
         "likes": 47,
         "comments": 0,
         "sentAt": "2026-11-28T08:03:30Z"
@@ -457,6 +457,13 @@
       "date": "2026-12-15",
       "totalViews": 54805,
       "totalLikes": 539,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-16",
+      "totalViews": 54832,
+      "totalLikes": 543,
       "totalComments": 6,
       "postsSent": 48
     }
