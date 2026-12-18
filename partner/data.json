@@ -1,11 +1,11 @@
 {
   "latest": {
-    "updatedAt": "2026-12-17T08:52:00Z",
+    "updatedAt": "2026-12-18T08:52:00Z",
     "summary": {
-      "views": 12881,
-      "likes": 189,
+      "views": 12909,
+      "likes": 192,
       "comments": 0,
-      "engagementRate": 1.47,
+      "engagementRate": 1.49,
       "posts": 14,
       "scheduled": 0
     },
@@ -22,8 +22,8 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34384,
-        "likes": 280,
+        "views": 34412,
+        "likes": 283,
         "comments": 0
       },
       {
@@ -39,7 +39,7 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 703,
+        "views": 707,
         "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
@@ -55,8 +55,8 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1168,
-        "likes": 36,
+        "views": 1188,
+        "likes": 39,
         "comments": 0,
         "sentAt": "2026-12-05T10:02:47Z"
       },
@@ -79,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1876,
+        "views": 1878,
         "likes": 22,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -95,7 +95,7 @@
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 710,
+        "views": 711,
         "likes": 5,
         "comments": 0,
         "sentAt": "2026-12-02T18:33:46Z"
@@ -111,7 +111,7 @@
       {
         "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 693,
+        "views": 694,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -471,6 +471,13 @@
       "date": "2026-12-17",
       "totalViews": 54920,
       "totalLikes": 546,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-18",
+      "totalViews": 54948,
+      "totalLikes": 549,
       "totalComments": 6,
       "postsSent": 48
     }
