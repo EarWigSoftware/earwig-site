@@ -1,11 +1,11 @@
 {
   "latest": {
-    "updatedAt": "2026-12-20T08:52:00Z",
+    "updatedAt": "2026-12-21T08:52:00Z",
     "summary": {
-      "views": 12966,
+      "views": 12991,
       "likes": 194,
       "comments": 0,
-      "engagementRate": 1.5,
+      "engagementRate": 1.49,
       "posts": 14,
       "scheduled": 0
     },
@@ -22,7 +22,7 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34468,
+        "views": 34523,
         "likes": 285,
         "comments": 0
       },
@@ -39,7 +39,7 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 713,
+        "views": 715,
         "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
@@ -55,7 +55,7 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1224,
+        "views": 1239,
         "likes": 41,
         "comments": 0,
         "sentAt": "2026-12-05T10:02:47Z"
@@ -79,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1888,
+        "views": 1891,
         "likes": 22,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -95,7 +95,7 @@
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 712,
+        "views": 713,
         "likes": 5,
         "comments": 0,
         "sentAt": "2026-12-02T18:33:46Z"
@@ -111,7 +111,7 @@
       {
         "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 695,
+        "views": 697,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -127,7 +127,7 @@
       {
         "service": "tiktok",
         "caption": "Ever been stuck working out a riff?",
-        "views": 1787,
+        "views": 1789,
         "likes": 47,
         "comments": 0,
         "sentAt": "2026-11-28T08:03:30Z"
@@ -491,6 +491,13 @@
     {
       "date": "2026-12-20",
       "totalViews": 55005,
+      "totalLikes": 551,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-21",
+      "totalViews": 55060,
       "totalLikes": 551,
       "totalComments": 6,
       "postsSent": 48
