@@ -1,11 +1,11 @@
 {
   "latest": {
-    "updatedAt": "2026-12-24T08:52:00Z",
+    "updatedAt": "2026-12-25T08:52:00Z",
     "summary": {
-      "views": 13056,
-      "likes": 196,
+      "views": 13083,
+      "likes": 197,
       "comments": 0,
-      "engagementRate": 1.5,
+      "engagementRate": 1.51,
       "posts": 14,
       "scheduled": 0
     },
@@ -22,8 +22,8 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34586,
-        "likes": 287,
+        "views": 34644,
+        "likes": 289,
         "comments": 0
       },
       {
@@ -39,7 +39,7 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 723,
+        "views": 725,
         "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
@@ -55,8 +55,8 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1265,
-        "likes": 43,
+        "views": 1278,
+        "likes": 44,
         "comments": 0,
         "sentAt": "2026-12-05T10:02:47Z"
       },
@@ -79,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1915,
+        "views": 1920,
         "likes": 22,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -95,7 +95,7 @@
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 714,
+        "views": 716,
         "likes": 5,
         "comments": 0,
         "sentAt": "2026-12-02T18:33:46Z"
@@ -111,7 +111,7 @@
       {
         "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 698,
+        "views": 701,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -127,7 +127,7 @@
       {
         "service": "tiktok",
         "caption": "Ever been stuck working out a riff?",
-        "views": 1792,
+        "views": 1794,
         "likes": 47,
         "comments": 0,
         "sentAt": "2026-11-28T08:03:30Z"
@@ -520,6 +520,13 @@
       "date": "2026-12-24",
       "totalViews": 55125,
       "totalLikes": 553,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-25",
+      "totalViews": 55183,
+      "totalLikes": 555,
       "totalComments": 6,
       "postsSent": 48
     }
