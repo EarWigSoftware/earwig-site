@@ -1,8 +1,8 @@
 {
   "latest": {
-    "updatedAt": "2026-12-25T08:52:00Z",
+    "updatedAt": "2026-12-26T08:52:00Z",
     "summary": {
-      "views": 13083,
+      "views": 13087,
       "likes": 197,
       "comments": 0,
       "engagementRate": 1.51,
@@ -22,7 +22,7 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34644,
+        "views": 34648,
         "likes": 289,
         "comments": 0
       },
@@ -39,7 +39,7 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 725,
+        "views": 726,
         "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
@@ -79,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1920,
+        "views": 1923,
         "likes": 22,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -526,6 +526,13 @@
     {
       "date": "2026-12-25",
       "totalViews": 55183,
+      "totalLikes": 555,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-26",
+      "totalViews": 55187,
       "totalLikes": 555,
       "totalComments": 6,
       "postsSent": 48
