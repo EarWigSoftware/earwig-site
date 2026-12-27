@@ -1,12 +1,12 @@
 {
   "latest": {
-    "updatedAt": "2026-12-26T08:52:00Z",
+    "updatedAt": "2026-12-27T08:52:00Z",
     "summary": {
-      "views": 13087,
-      "likes": 197,
+      "views": 11778,
+      "likes": 179,
       "comments": 0,
-      "engagementRate": 1.51,
-      "posts": 14,
+      "engagementRate": 1.52,
+      "posts": 13,
       "scheduled": 0
     },
     "channels": [
@@ -14,7 +14,7 @@
         "service": "instagram",
         "handle": "playstave",
         "posts": 15,
-        "views": 10094,
+        "views": 10095,
         "likes": 179,
         "comments": 4
       },
@@ -22,7 +22,7 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34648,
+        "views": 34659,
         "likes": 289,
         "comments": 0
       },
@@ -39,7 +39,7 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 726,
+        "views": 728,
         "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
@@ -55,7 +55,7 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1278,
+        "views": 1285,
         "likes": 44,
         "comments": 0,
         "sentAt": "2026-12-05T10:02:47Z"
@@ -79,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1923,
+        "views": 1925,
         "likes": 22,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -139,14 +139,6 @@
         "likes": 7,
         "comments": 0,
         "sentAt": "2026-11-27T18:39:12Z"
-      },
-      {
-        "service": "instagram",
-        "caption": "How do you play this?",
-        "views": 1320,
-        "likes": 18,
-        "comments": 0,
-        "sentAt": "2026-11-26T18:32:59Z"
       }
     ],
     "upcoming": []
@@ -533,6 +525,13 @@
     {
       "date": "2026-12-26",
       "totalViews": 55187,
+      "totalLikes": 555,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-27",
+      "totalViews": 55199,
       "totalLikes": 555,
       "totalComments": 6,
       "postsSent": 48
