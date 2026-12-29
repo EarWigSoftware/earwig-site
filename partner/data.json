@@ -1,8 +1,8 @@
 {
   "latest": {
-    "updatedAt": "2026-12-28T08:52:00Z",
+    "updatedAt": "2026-12-29T08:52:00Z",
     "summary": {
-      "views": 8666,
+      "views": 8677,
       "likes": 126,
       "comments": 0,
       "engagementRate": 1.45,
@@ -22,7 +22,7 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34686,
+        "views": 34697,
         "likes": 290,
         "comments": 0
       },
@@ -39,7 +39,7 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 731,
+        "views": 733,
         "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
@@ -55,7 +55,7 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1291,
+        "views": 1296,
         "likes": 45,
         "comments": 0,
         "sentAt": "2026-12-05T10:02:47Z"
@@ -79,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1931,
+        "views": 1932,
         "likes": 22,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -95,7 +95,7 @@
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 721,
+        "views": 722,
         "likes": 5,
         "comments": 0,
         "sentAt": "2026-12-02T18:33:46Z"
@@ -111,7 +111,7 @@
       {
         "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 705,
+        "views": 707,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -523,6 +523,13 @@
     {
       "date": "2026-12-28",
       "totalViews": 55226,
+      "totalLikes": 556,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-29",
+      "totalViews": 55237,
       "totalLikes": 556,
       "totalComments": 6,
       "postsSent": 48
