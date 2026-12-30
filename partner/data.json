@@ -1,8 +1,8 @@
 {
   "latest": {
-    "updatedAt": "2026-12-29T08:52:00Z",
+    "updatedAt": "2026-12-30T08:52:00Z",
     "summary": {
-      "views": 8677,
+      "views": 8698,
       "likes": 126,
       "comments": 0,
       "engagementRate": 1.45,
@@ -22,7 +22,7 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34697,
+        "views": 34758,
         "likes": 290,
         "comments": 0
       },
@@ -30,7 +30,7 @@
         "service": "youtube",
         "handle": "Stave",
         "posts": 16,
-        "views": 10445,
+        "views": 10447,
         "likes": 87,
         "comments": 2
       }
@@ -39,7 +39,7 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 733,
+        "views": 734,
         "likes": 9,
         "comments": 0,
         "sentAt": "2026-12-07T18:32:43Z"
@@ -55,7 +55,7 @@
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1296,
+        "views": 1304,
         "likes": 45,
         "comments": 0,
         "sentAt": "2026-12-05T10:02:47Z"
@@ -79,7 +79,7 @@
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1932,
+        "views": 1937,
         "likes": 22,
         "comments": 0,
         "sentAt": "2026-12-03T18:32:08Z"
@@ -95,7 +95,7 @@
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 722,
+        "views": 724,
         "likes": 5,
         "comments": 0,
         "sentAt": "2026-12-02T18:33:46Z"
@@ -111,7 +111,7 @@
       {
         "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 707,
+        "views": 710,
         "likes": 11,
         "comments": 0,
         "sentAt": "2026-12-01T18:32:54Z"
@@ -119,7 +119,7 @@
       {
         "service": "youtube",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 1183,
+        "views": 1185,
         "likes": 3,
         "comments": 0,
         "sentAt": "2026-12-01T18:30:54Z"
@@ -530,6 +530,13 @@
     {
       "date": "2026-12-29",
       "totalViews": 55237,
+      "totalLikes": 556,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2026-12-30",
+      "totalViews": 55300,
       "totalLikes": 556,
       "totalComments": 6,
       "postsSent": 48
