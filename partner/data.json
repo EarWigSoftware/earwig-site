@@ -1,12 +1,12 @@
 {
   "latest": {
-    "updatedAt": "2026-12-31T08:52:00Z",
+    "updatedAt": "2027-01-01T08:52:00Z",
     "summary": {
-      "views": 8705,
-      "likes": 126,
+      "views": 6837,
+      "likes": 113,
       "comments": 0,
-      "engagementRate": 1.45,
-      "posts": 11,
+      "engagementRate": 1.65,
+      "posts": 9,
       "scheduled": 0
     },
     "channels": [
@@ -22,8 +22,8 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34764,
-        "likes": 290,
+        "views": 34795,
+        "likes": 291,
         "comments": 0
       },
       {
@@ -39,90 +39,386 @@
       {
         "service": "tiktok",
         "caption": "One take on the piano.",
-        "views": 737,
+        "sentAt": "2026-12-07T18:32:43Z",
+        "views": 740,
         "likes": 9,
-        "comments": 0,
-        "sentAt": "2026-12-07T18:32:43Z"
+        "comments": 0
       },
       {
         "service": "youtube",
         "caption": "One take on the piano.",
+        "sentAt": "2026-12-07T18:31:42Z",
         "views": 221,
         "likes": 3,
-        "comments": 0,
-        "sentAt": "2026-12-07T18:31:42Z"
+        "comments": 0
       },
       {
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
-        "views": 1307,
+        "sentAt": "2026-12-05T10:02:47Z",
+        "views": 1319,
         "likes": 45,
-        "comments": 0,
-        "sentAt": "2026-12-05T10:02:47Z"
+        "comments": 0
       },
       {
         "service": "instagram",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
+        "sentAt": "2026-12-05T10:01:50Z",
         "views": 412,
         "likes": 20,
-        "comments": 0,
-        "sentAt": "2026-12-05T10:01:50Z"
+        "comments": 0
       },
       {
         "service": "youtube",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
+        "sentAt": "2026-12-05T10:00:36Z",
         "views": 378,
         "likes": 1,
-        "comments": 0,
-        "sentAt": "2026-12-05T10:00:36Z"
+        "comments": 0
       },
       {
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
-        "views": 1937,
-        "likes": 22,
-        "comments": 0,
-        "sentAt": "2026-12-03T18:32:08Z"
+        "sentAt": "2026-12-03T18:32:08Z",
+        "views": 1945,
+        "likes": 23,
+        "comments": 0
       },
       {
         "service": "youtube",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
+        "sentAt": "2026-12-03T18:31:22Z",
         "views": 368,
         "likes": 4,
-        "comments": 0,
-        "sentAt": "2026-12-03T18:31:22Z"
+        "comments": 0
       },
       {
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
-        "views": 724,
+        "sentAt": "2026-12-02T18:33:46Z",
+        "views": 728,
         "likes": 5,
-        "comments": 0,
-        "sentAt": "2026-12-02T18:33:46Z"
+        "comments": 0
       },
       {
         "service": "youtube",
         "caption": "One take on acoustic guitar.",
+        "sentAt": "2026-12-02T18:31:27Z",
         "views": 726,
         "likes": 3,
-        "comments": 0,
-        "sentAt": "2026-12-02T18:31:27Z"
+        "comments": 0
       },
       {
         "service": "tiktok",
         "caption": "Played one strum pattern on the acoustic.",
-        "views": 710,
+        "sentAt": "2026-12-01T18:32:54Z",
+        "views": 714,
         "likes": 11,
-        "comments": 0,
-        "sentAt": "2026-12-01T18:32:54Z"
+        "comments": 0
       },
       {
         "service": "youtube",
         "caption": "Played one strum pattern on the acoustic.",
+        "sentAt": "2026-12-01T18:30:54Z",
         "views": 1185,
         "likes": 3,
-        "comments": 0,
-        "sentAt": "2026-12-01T18:30:54Z"
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "Ever been stuck working out a riff?",
+        "sentAt": "2026-11-28T08:03:30Z",
+        "views": 1799,
+        "likes": 47,
+        "comments": 0
+      },
+      {
+        "service": "youtube",
+        "caption": "Stuck working out the notes to a riff?",
+        "sentAt": "2026-11-27T18:39:12Z",
+        "views": 1342,
+        "likes": 7,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "How do you play this?",
+        "sentAt": "2026-11-26T18:32:59Z",
+        "views": 1320,
+        "likes": 18,
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "No tab for it anywhere?",
+        "sentAt": "2026-11-14T18:33:15Z",
+        "views": 798,
+        "likes": 13,
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "Too fast to follow?",
+        "sentAt": "2026-11-13T18:32:58Z",
+        "views": 756,
+        "likes": 11,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "Too fast to follow?",
+        "sentAt": "2026-11-13T18:32:57Z",
+        "views": 214,
+        "likes": 2,
+        "comments": 0
+      },
+      {
+        "service": "youtube",
+        "caption": "Too fast to follow?",
+        "sentAt": "2026-11-13T18:31:17Z",
+        "views": 257,
+        "likes": 2,
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "The opening of Clair de Lune at half speed in Stave.",
+        "sentAt": "2026-11-12T18:33:40Z",
+        "views": 804,
+        "likes": 6,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "The opening of Clair de Lune at half speed in Stave.",
+        "sentAt": "2026-11-12T18:33:25Z",
+        "views": 201,
+        "likes": 4,
+        "comments": 0
+      },
+      {
+        "service": "youtube",
+        "caption": "The opening of Clair de Lune at half speed in Stave.",
+        "sentAt": "2026-11-12T18:31:51Z",
+        "views": 52,
+        "likes": 1,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "Played once.",
+        "sentAt": "2026-11-11T18:34:14Z",
+        "views": 237,
+        "likes": 12,
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "Played once.",
+        "sentAt": "2026-11-11T18:34:02Z",
+        "views": 727,
+        "likes": 6,
+        "comments": 0
+      },
+      {
+        "service": "youtube",
+        "caption": "Played once.",
+        "sentAt": "2026-11-11T18:32:16Z",
+        "views": 7,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "Played it once.",
+        "sentAt": "2026-11-10T18:33:03Z",
+        "views": 817,
+        "likes": 14,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "Played it once.",
+        "sentAt": "2026-11-10T18:32:57Z",
+        "views": 217,
+        "likes": 7,
+        "comments": 0
+      },
+      {
+        "service": "youtube",
+        "caption": "Played it once.",
+        "sentAt": "2026-11-10T18:31:09Z",
+        "views": 471,
+        "likes": 3,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
+        "sentAt": "2026-11-07T18:31:29Z",
+        "views": 1142,
+        "likes": 18,
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
+        "sentAt": "2026-11-07T18:31:20Z",
+        "views": 846,
+        "likes": 37,
+        "comments": 0
+      },
+      {
+        "service": "youtube",
+        "caption": "One take on my upright last night, recorded on my phone and run through Stave.",
+        "sentAt": "2026-11-07T18:30:20Z",
+        "views": 1166,
+        "likes": 16,
+        "comments": 2
+      },
+      {
+        "service": "tiktok",
+        "caption": "How do you play this?",
+        "sentAt": "2026-11-06T18:32:24Z",
+        "views": 770,
+        "likes": 11,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "How do you play this?",
+        "sentAt": "2026-11-06T18:31:45Z",
+        "views": 1705,
+        "likes": 18,
+        "comments": 0
+      },
+      {
+        "service": "youtube",
+        "caption": "How do you play this?",
+        "sentAt": "2026-11-06T18:30:53Z",
+        "views": 1228,
+        "likes": 10,
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "Clair de Lune on my upright, recorded on my phone.",
+        "sentAt": "2026-11-05T18:33:01Z",
+        "views": 780,
+        "likes": 16,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "Clair de Lune on my upright, recorded on my phone.",
+        "sentAt": "2026-11-05T18:31:51Z",
+        "views": 485,
+        "likes": 12,
+        "comments": 0
+      },
+      {
+        "service": "youtube",
+        "caption": "Clair de Lune on my upright, recorded on my phone and run through Stave.",
+        "sentAt": "2026-11-05T18:31:18Z",
+        "views": 663,
+        "likes": 9,
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "No tab for it anywhere?",
+        "sentAt": "2026-11-04T18:34:04Z",
+        "views": 819,
+        "likes": 10,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "No tab for it anywhere?",
+        "sentAt": "2026-11-04T18:33:10Z",
+        "views": 279,
+        "likes": 13,
+        "comments": 0
+      },
+      {
+        "service": "youtube",
+        "caption": "No tab for it anywhere?",
+        "sentAt": "2026-11-04T18:31:50Z",
+        "views": 1294,
+        "likes": 14,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "Stave is out now on the App Store.",
+        "sentAt": "2026-11-03T18:33:21Z",
+        "views": 415,
+        "likes": 8,
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "Stave is out now on the App Store.",
+        "sentAt": "2026-11-03T18:33:09Z",
+        "views": 20417,
+        "likes": 25,
+        "comments": 0
+      },
+      {
+        "service": "youtube",
+        "caption": "Stave is out now on the App Store.",
+        "sentAt": "2026-11-03T18:32:04Z",
+        "views": 282,
+        "likes": 1,
+        "comments": 0
+      },
+      {
+        "service": "tiktok",
+        "caption": "Welcome to Stave.",
+        "sentAt": "2026-11-02T19:06:59Z",
+        "views": 16,
+        "likes": 2,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "Welcome to Stave.",
+        "sentAt": "2026-11-02T19:06:57Z",
+        "views": 790,
+        "likes": 15,
+        "comments": 4
+      },
+      {
+        "service": "youtube",
+        "caption": "Welcome to Stave.",
+        "sentAt": "2026-11-02T19:05:21Z",
+        "views": 807,
+        "likes": 10,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "Stave listens to a recording and writes out what was played: tab, chords and notes, in time with it.",
+        "sentAt": "2026-10-14T19:18:47Z",
+        "views": 2351,
+        "likes": 26,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "Stave is coming to the App Store and Google Play.",
+        "sentAt": "2026-10-14T19:13:16Z",
+        "views": 201,
+        "likes": 2,
+        "comments": 0
+      },
+      {
+        "service": "instagram",
+        "caption": "For music teachers: record the piece once in the lesson, check it against your ears, and send your student the tab or the notation as a PDF.",
+        "sentAt": "2026-10-14T19:09:26Z",
+        "views": 128,
+        "likes": 4,
+        "comments": 0
       }
     ],
     "upcoming": []
@@ -545,6 +841,13 @@
       "date": "2026-12-31",
       "totalViews": 55308,
       "totalLikes": 556,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2027-01-01",
+      "totalViews": 55339,
+      "totalLikes": 557,
       "totalComments": 6,
       "postsSent": 48
     }
