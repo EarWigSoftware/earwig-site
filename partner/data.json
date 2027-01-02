@@ -1,12 +1,12 @@
 {
   "latest": {
-    "updatedAt": "2027-01-01T08:52:00Z",
+    "updatedAt": "2027-01-02T08:52:00Z",
     "summary": {
-      "views": 6837,
-      "likes": 113,
+      "views": 5396,
+      "likes": 105,
       "comments": 0,
-      "engagementRate": 1.65,
-      "posts": 9,
+      "engagementRate": 1.95,
+      "posts": 7,
       "scheduled": 0
     },
     "channels": [
@@ -22,7 +22,7 @@
         "service": "tiktok",
         "handle": "stave9246",
         "posts": 17,
-        "views": 34795,
+        "views": 34811,
         "likes": 291,
         "comments": 0
       },
@@ -40,7 +40,7 @@
         "service": "tiktok",
         "caption": "One take on the piano.",
         "sentAt": "2026-12-07T18:32:43Z",
-        "views": 740,
+        "views": 743,
         "likes": 9,
         "comments": 0
       },
@@ -56,7 +56,7 @@
         "service": "tiktok",
         "caption": "Played a reel on the piano, then Stave wrote out what it heard from the recording, in time with the music.",
         "sentAt": "2026-12-05T10:02:47Z",
-        "views": 1319,
+        "views": 1323,
         "likes": 45,
         "comments": 0
       },
@@ -80,7 +80,7 @@
         "service": "tiktok",
         "caption": "Strummed backing for a reel in E major on the acoustic.",
         "sentAt": "2026-12-03T18:32:08Z",
-        "views": 1945,
+        "views": 1951,
         "likes": 23,
         "comments": 0
       },
@@ -96,7 +96,7 @@
         "service": "tiktok",
         "caption": "One take on acoustic guitar.",
         "sentAt": "2026-12-02T18:33:46Z",
-        "views": 728,
+        "views": 731,
         "likes": 5,
         "comments": 0
       },
@@ -847,6 +847,13 @@
     {
       "date": "2027-01-01",
       "totalViews": 55339,
+      "totalLikes": 557,
+      "totalComments": 6,
+      "postsSent": 48
+    },
+    {
+      "date": "2027-01-02",
+      "totalViews": 55355,
       "totalLikes": 557,
       "totalComments": 6,
       "postsSent": 48
